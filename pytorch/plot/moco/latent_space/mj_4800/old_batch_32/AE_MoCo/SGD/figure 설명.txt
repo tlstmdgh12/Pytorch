@@ -1,0 +1,6 @@
+exper 1 : 4개 conv 전부 freeze
+exper 2 : 3개 conv freeze
+exper 3 : 2개 conv freeze
+exper 4 : 1개 conv freeze
+
+figure 이름의 epoch은 moco epoch임
